@@ -1,0 +1,8 @@
+{
+  "cucumber.glue": [
+    "steps/**/*.ts"
+  ],
+  "cucumberautocomplete.steps": [
+    "steps/**/*.ts"
+  ]
+}
