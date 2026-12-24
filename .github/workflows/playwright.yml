@@ -5,7 +5,7 @@ jobs:
     test:
         runs-on: ubuntu-latest
         env:
-            Base_URL: https://www.saucedemo.com
+            BASE_URL: https://www.saucedemo.com
         steps:
             - uses: actions/checkout@v5
             - uses: actions/setup-node@v5

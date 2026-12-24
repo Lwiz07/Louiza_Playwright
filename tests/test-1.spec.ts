@@ -13,7 +13,7 @@ test('test', async ({ page }) => {
   
   await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
   await page.locator('[data-test="shopping-cart-link"]').click();
-  await page.locator('[data-test="inventory-item-price"]').click();
+  await expect(page.getByText('$29.99', { exact: true }).first()).toBeVisible();
   await page.locator('[data-test="checkout"]').click();
   await page.locator('[data-test="firstName"]').click();
   await page.locator('[data-test="firstName"]').press('CapsLock');
